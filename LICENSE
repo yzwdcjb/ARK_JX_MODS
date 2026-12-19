@@ -1,21 +1,50 @@
-MIT License
+ARK JX MODS
+===========
 
-Copyright (c) 2026 宇宙无敌超级北.
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright (C) 2026 宇宙无敌超级北, 古城, 酒吞
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+----------------------------------------------------------------------
+附加条款（Additional Terms）
+----------------------------------------------------------------------
+
+1. 禁止转售
+   本项目及其任何衍生作品、修改版本、打包版本，均不得以任何形式
+   出售、出租、或用于任何以营利为目的的商业活动。
+   （This project and any derivatives MUST NOT be sold, resold,
+    rented, or used for any commercial purpose.）
+
+2. 保留署名
+   任何分发、转载、修改行为，必须保留原作者署名：
+       宇宙无敌超级北 / 古城 / 酒吞
+   并在显著位置标注原始仓库地址：
+       https://github.com/yzwdcjb/ARK_JX_MODS
+
+3. 禁止删除版权信息
+   不得移除本文件或任何文件中的作者信息、许可声明、仓库链接。
+
+4. 修改必须开源
+   如果你修改并分发本项目，必须以相同许可公开修改后的完整源文件。
+
+5. 免责声明
+   本项目按"现状"提供，作者不对使用后果承担任何责任。
+
+----------------------------------------------------------------------
+
+For the full text of the GNU Affero General Public License v3,
+see: https://www.gnu.org/licenses/agpl-3.0.txt
