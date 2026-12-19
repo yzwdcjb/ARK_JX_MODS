@@ -1,4 +1,4 @@
-# ARK JX MODS
+﻿# ARK JX MODS
 
 > 方舟生存飞升（ARK: Survival Ascended）JX 系列模组 —— 开源项目
 
@@ -66,6 +66,36 @@ https://github.com/yzwdcjb/ARK_JX_MODS
    如果你看到的版本没有作者信息，说明它被二次篡改过
 
 ---
+
+## 分卷文件说明
+
+由于 GitHub 单文件 100 MB 限制，以下文件被切成两段：
+
+```
+JX_Bb01/JX_Bb01/maps/1.uasset        原始 102.3 MB
+  ├─ 1.uasset.part1                  51.1 MB
+  └─ 1.uasset.part2                  51.1 MB
+```
+
+**合并方法（Windows）：**
+
+```bat
+copy /b 1.uasset.part1 + 1.uasset.part2 1.uasset
+```
+
+**合并方法（Linux / macOS）：**
+
+```bash
+cat 1.uasset.part1 1.uasset.part2 > 1.uasset
+```
+
+**SHA256 校验值：**
+
+```
+2BA5818D5DC1BEA5BE60807C7D122F4F12BF9DEB8F0075ABBF31D0908031EAA4
+```
+
+合并后哈希必须与原始一致，否则文件损坏。
 
 ## 如何验证来源
 
