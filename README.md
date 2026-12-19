@@ -1,6 +1,15 @@
-﻿# ARK JX MODS
+# ARK JX MODS
 
-> 方舟生存飞升（ARK: Survival Ascended）JX 系列模组 —— 开源项目
+> 方舟生存进化（ARK: Survival Evolved / ARK 1.0）JX 系列模组 —— 开源项目
+
+**引擎版本 / Engine Version**
+
+```
+Unreal Engine 4  （uasset Header: LegacyFileVersion = -3, FileVersionUE4 = 404）
+```
+
+> ⚠️ 本仓库为 **ARK 1.0（Survival Evolved，UE4）** 的模组源文件，
+> 不能直接用于 ARK 1.5（Survival Ascended，UE5）。
 
 **作者 / Authors**
 

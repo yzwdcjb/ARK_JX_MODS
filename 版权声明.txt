@@ -1,4 +1,4 @@
-ARK JX MODS - 版权与许可声明 / Copyright & License Notice
+﻿ARK JX MODS (ARK 1.0 / UE4) - 版权与许可声明 / Copyright & License Notice
 ================================================================
 
 作者 / Authors:
