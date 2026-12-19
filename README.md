@@ -1,4 +1,4 @@
-# ARK JX MODS
+﻿# ARK JX MODS
 
 > 方舟生存进化（ARK: Survival Evolved / ARK 1.0）JX 系列模组 —— 开源项目
 
@@ -20,6 +20,16 @@ Unreal Engine 4  （uasset Header: LegacyFileVersion = -3, FileVersionUE4 = 404�
 **仓库 / Repository**
 
 https://github.com/yzwdcjb/ARK_JX_MODS
+
+---
+
+## 下载 / 克隆
+
+```bat
+git clone --depth 1 https://github.com/yzwdcjb/ARK_JX_MODS.git
+```
+
+完整说明（含加速、分卷合并、校验）：[如何获取.md](如何获取.md)
 
 ---
 
